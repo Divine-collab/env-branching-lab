@@ -47,7 +47,7 @@ router.delete('/:id', async (req, res) => {
 });
 
 // READ ONE USER
-router.get('/:id', async (req, res) => {
+router.put('/:id', async (req, res) => {
   try {
     const user = await User.findById(req.params.id);
     if (!user) {
